@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcpstat-sdk"
+version = "0.1.0"
+description = "Python SDK for MCPStat telemetry"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "MCPStat" }]
+keywords = ["mcp", "telemetry", "mcpstat", "observability"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://mcpstat.com"
+Repository = "https://github.com/mcpstattech/python-sdk"
+Documentation = "https://github.com/mcpstattech/python-sdk/tree/main/docs/en"
+Issues = "https://github.com/mcpstattech/python-sdk/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
