@@ -1,1 +1,2 @@
-recursive-include docs *.md
+include docs/en/README.md docs/ru/README.md
+global-exclude [Aa][Gg][Ee][Nn][Tt][Ss]*.[Mm][Dd]
